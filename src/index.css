@@ -1,0 +1,77 @@
+/* ===========================================================
+   GLOBAL FOUNDATION — "SOLE" shoe dashboard
+   High-contrast athletic system: white canvas, black ink,
+   one vivid orange accent. Tokens + reset live here;
+   component styling lives in App.css.
+   =========================================================== */
+
+:root {
+  /* --- Core palette --- */
+  --bg: #ffffff;
+  --surface: #f4f4f6;
+  --surface-2: #ebebef;
+  --ink: #0a0a0b; /* near-black text */
+  --ink-soft: #6b6b73; /* secondary text */
+  --line: #e6e6ea;
+  --accent: #ff4d12; /* vivid Nike-orange pop */
+  --accent-deep: #e23a05;
+  --star: #ffb020; /* warm gold for ratings */
+
+  /* --- Type --- */
+  --display: 'Anton', 'Arial Narrow', sans-serif; /* condensed athletic */
+  --sans: 'Inter', system-ui, sans-serif;
+
+  /* --- Motion --- */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  color-scheme: light;
+  color: var(--ink);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Respect reduced-motion preferences. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
