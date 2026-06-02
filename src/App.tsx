@@ -6,6 +6,7 @@ import { StatsStrip } from './components/StatsStrip'
 import { ShoeCard } from './components/ShoeCard'
 import { ShoeModal } from './components/ShoeModal'
 import { StarRating } from './components/StarRating'
+import { WelcomePopup } from './components/WelcomePopup'
 
 type Sort = 'rating' | 'newest' | 'name'
 
@@ -58,6 +59,9 @@ function App() {
 
   return (
     <div className="page">
+      {/* Shows on every page load / refresh */}
+      <WelcomePopup />
+
       {/* ===================== HERO ===================== */}
       <header className="hero">
         <div className="hero-bg" aria-hidden="true" />
