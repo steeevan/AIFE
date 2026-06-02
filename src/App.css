@@ -834,6 +834,123 @@
 }
 
 /* =====================================================
+   WELCOME POPUP (on page load)
+   ===================================================== */
+.welcome-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(10, 10, 11, 0.6);
+  backdrop-filter: blur(6px);
+  animation: overlay-in 0.35s ease both;
+}
+
+.welcome {
+  position: relative;
+  width: min(440px, 100%);
+  background: #fff;
+  color: var(--ink);
+  border-radius: 12px;
+  padding: clamp(28px, 5vw, 44px);
+  overflow: hidden;
+  text-align: left;
+  animation: modal-in 0.45s var(--ease) both;
+}
+
+/* Diagonal accent slab in the corner for athletic energy. */
+.welcome::before {
+  content: '';
+  position: absolute;
+  top: -40px;
+  right: -60px;
+  width: 180px;
+  height: 180px;
+  background: linear-gradient(180deg, var(--accent), var(--accent-deep));
+  transform: rotate(35deg);
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.welcome-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 100px;
+  border: none;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 14px;
+  cursor: pointer;
+  transition:
+    background 0.2s var(--ease),
+    color 0.2s var(--ease),
+    transform 0.2s var(--ease);
+}
+
+.welcome-close:hover {
+  background: var(--accent);
+  color: #fff;
+  transform: rotate(90deg);
+}
+
+.welcome-eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.welcome-title {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(34px, 6vw, 50px);
+  line-height: 0.95;
+  text-transform: uppercase;
+  margin: 0 0 14px;
+}
+
+.welcome-title span {
+  color: var(--accent);
+}
+
+.welcome-copy {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 0 0 26px;
+}
+
+.welcome-cta {
+  width: 100%;
+  border: none;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 16px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition:
+    background 0.25s var(--ease),
+    transform 0.25s var(--ease);
+}
+
+.welcome-cta:hover {
+  background: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* =====================================================
    FOOTER
    ===================================================== */
 .footer {
